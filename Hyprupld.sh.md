@@ -1,10 +1,13 @@
-# Guns.lol.sh  
+# Hyprupld.sh 
 Originally named Hyprupld.sh this script is what caused this repo to be made  
-It will ask you for your image host key for [Guns.lol](https://guns.lol/imagehost) which is a paid image host  
+This will ask you for your image host key (From either e-z.gg or guns.lol)  
 Once setup it will take screenshots as expected but then send them off to guns and give you a link when responded to  
 You will get a notification when it has copied the link to your clipboard for you  
 
 ## Custom URL Setup  
+### INFORMATION  
+I am using Guns.lol.sh as an example, these instructions should be similar for all scripts  
+
 The script supports CUSTOM URLS which in this case will be explained with Cloudflare as your DNS  
 Setting up a domain on Cloudflare is free to do but you still have to pay for the domain itself  
 > This is on a yearly basis so domains are rented on a yearly subscription  
@@ -28,8 +31,8 @@ Then follow the example below making sure to set the URL to the URL you wish to 
 ![image](https://github.com/user-attachments/assets/b6ce665c-62ff-4605-bfb2-d160174249c6)
 You can repeat these Cloudflare steps for as many domains as you'd like as we have support for MULTIPLE domains picked at random  
 
-## Editing Guns.lol.sh for Custom Domain use  
-Open Guns.lol.sh in your favorite editor and go to line 223, you will only be modifying from there and below  
+## Editing Hyprupld.sh for Custom Domain use  
+Open Hyprupld.sh in your favorite editor and go to line 223, you will only be modifying from there and below  
 Uncomment `url_list` and each line with it (lines 223 to 226)  
 ![image](https://github.com/user-attachments/assets/a084a181-bc23-4498-ad83-aa02a765c8b4)
 In the `url_list` you want to replace guns.website.lol with the domain you setup on Cloudflare  
@@ -40,6 +43,6 @@ Uncomment lines 232, 233, 236, and 239 while commenting out line 240
 
 Your script should look more like this now, of course the placeholder domains changed to your custom domains  
 ![image](https://github.com/user-attachments/assets/edd0250b-b582-4b72-98ad-e7c67ba5df19)  
-The last step is to go onto your [Guns Imagehost Settings](https://guns.lol/imagehost) and setting your domain from them to xvids.lol (this was easier for me to setup at the time)  
+The last step is to go onto your Image Host and setting your domain from them  
 ![image](https://github.com/user-attachments/assets/7bfc3068-5b1f-456c-9cbc-ea594a56793b)  
 Once you have finished all of these steps you will be given your custom url as your guns image link!
