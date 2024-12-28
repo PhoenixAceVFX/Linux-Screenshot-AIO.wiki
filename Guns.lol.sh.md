@@ -1,5 +1,5 @@
 # Guns.lol.sh  
-Originally named Hyprupload.sh this script is what caused this repo to be made  
+Originally named Hyprupld.sh this script is what caused this repo to be made  
 It will ask you for your image host key for [Guns.lol](https://guns.lol/imagehost) which is a paid image host  
 Once setup it will take screenshots as expected but then send them off to guns and give you a link when responded to  
 You will get a notification when it has copied the link to your clipboard for you  
