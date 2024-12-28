@@ -1,1 +1,2 @@
-Welcome to the Linux-Screenshot-AIO wiki!
+You can find more on the right side  
+This includes custom url support on guns.lol.sh
